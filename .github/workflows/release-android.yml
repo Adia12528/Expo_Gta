@@ -1,0 +1,25 @@
+name: Android production release
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Build downloadable APK
+        run: npx --yes eas-cli@latest build --platform android --profile production-apk --non-interactive
+
+      - name: Build and submit Play Store release
+        run: npx --yes eas-cli@latest build --platform android --profile production --auto-submit-with-profile production --non-interactive

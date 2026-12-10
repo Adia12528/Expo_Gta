@@ -2,13 +2,11 @@
   "name": "open-world-expo",
   "version": "1.0.0",
   "main": "node_modules/expo/AppEntry.js",
-  "scripts": {
-    "start": "expo start",
-    "android": "expo start --android"
-  },
+  "scripts": { "start": "expo start", "android": "expo start --android" },
   "dependencies": {
     "expo": "~52.0.0",
     "expo-asset": "~11.0.1",
+    "expo-file-system": "~18.0.12",
     "expo-keep-awake": "~14.0.1",
     "expo-navigation-bar": "~4.0.7",
     "expo-screen-orientation": "~8.0.0",
