@@ -46,7 +46,7 @@ The workflow at `.github/workflows/release-android.yml` runs on every push to `m
 
 Before using the workflow:
 
-1. Push the project to GitHub and add an `EXPO_TOKEN` repository secret from your Expo account.
+1. Create an access token in your Expo account, then add it to the GitHub repository under **Settings → Secrets and variables → Actions → New repository secret**. Name it exactly `EXPO_TOKEN`. The workflow checks for this secret before starting a build and stops with an actionable error if it is missing.
 2. Configure Android signing credentials and a Google Play service account with access to the app in EAS.
 3. Create the Play Store app listing and complete required store, policy, and testing setup. The first App Bundle must be uploaded manually before EAS Submit can submit later releases.
 4. Run the workflow from `main`.

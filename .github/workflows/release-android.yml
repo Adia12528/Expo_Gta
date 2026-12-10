@@ -18,6 +18,13 @@ jobs:
       - name: Check out source
         uses: actions/checkout@v4
 
+      - name: Validate Expo authentication
+        run: |
+          if [ -z "$EXPO_TOKEN" ]; then
+            echo "::error::EXPO_TOKEN is missing. Add it under GitHub Settings > Secrets and variables > Actions."
+            exit 1
+          fi
+
       - name: Build downloadable APK
         run: npx --yes eas-cli@latest build --platform android --profile production-apk --non-interactive
 
