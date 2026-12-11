@@ -2,6 +2,7 @@
   "expo": {
     "name": "Sunport: Open World",
     "slug": "sunport-open-world",
+    "owner": "adityasonis-organisation",
     "version": "1.0.0",
     "orientation": "default",
     "userInterfaceStyle": "dark",
@@ -31,7 +32,6 @@
         "VIBRATE",
         "WAKE_LOCK"
       ],
-      "versionCode": 1,
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#121638"
@@ -43,6 +43,10 @@
     },
     "icon": "./assets/icon.png",
     "description": "Sunport: Open World is an original low-poly open-world driving and exploration game.",
-    "extra": {}
+    "extra": {
+      "eas": {
+        "projectId": "1553f183-3bf9-4ac7-8029-04adbeb75117"
+      }
+    }
   }
 }

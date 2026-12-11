@@ -28,14 +28,17 @@ jobs:
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 24
           cache: npm
 
       - name: Install dependencies
         run: npm ci
 
+      - name: Validate Expo project
+        run: npm run doctor
+
       - name: Build downloadable APK
-        run: npx --yes eas-cli@latest build --platform android --profile production-apk --non-interactive
+        run: npx --yes eas-cli@latest build --platform android --profile preview --non-interactive
 
       - name: Build and submit Play Store release
         run: npx --yes eas-cli@latest build --platform android --profile production --auto-submit-with-profile production --non-interactive

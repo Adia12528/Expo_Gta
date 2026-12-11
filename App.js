@@ -8,7 +8,7 @@ import * as NavigationBar from "expo-navigation-bar";
 import * as ScreenOrientation from "expo-screen-orientation";
 
 /* Put your Render multiplayer URL here, e.g. "wss://your-app.onrender.com/ws" (optional; can also be typed in the Online screen). */
-const GAME_SERVER = "";
+const GAME_SERVER = "wss://support-d5wj.onrender.com/ws";
 
 export default function App() {
   useKeepAwake();
