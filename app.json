@@ -25,6 +25,7 @@
     ],
     "android": {
       "package": "com.adi.sunportopenworld",
+      "versionCode": 5,
       "permissions": [
         "RECORD_AUDIO",
         "MODIFY_AUDIO_SETTINGS",
