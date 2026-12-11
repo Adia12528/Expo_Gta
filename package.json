@@ -1,18 +1,22 @@
 {
-  "name": "open-world-expo",
+  "name": "sunport-open-world",
   "version": "1.0.0",
-  "main": "node_modules/expo/AppEntry.js",
-  "scripts": { "start": "expo start", "android": "expo start --android" },
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "doctor": "npx expo-doctor"
+  },
   "dependencies": {
-    "expo": "~52.0.0",
-    "expo-asset": "~11.0.1",
-    "expo-file-system": "~18.0.12",
-    "expo-keep-awake": "~14.0.1",
-    "expo-navigation-bar": "~4.0.7",
-    "expo-screen-orientation": "~8.0.0",
-    "expo-status-bar": "~2.0.0",
-    "react": "18.3.1",
-    "react-native": "0.76.9",
-    "react-native-webview": "13.12.5"
+    "expo": "~58.1.2",
+    "expo-asset": "~58.0.21",
+    "expo-keep-awake": "~58.0.4",
+    "expo-navigation-bar": "~58.0.4",
+    "expo-screen-orientation": "~58.0.4",
+    "expo-status-bar": "~58.0.6",
+    "react": "19.3.0",
+    "react-native": "0.88.2",
+    "react-native-webview": "14.0.1",
+    "expo-splash-screen": "~58.0.15"
   }
 }
