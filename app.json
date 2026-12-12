@@ -24,7 +24,6 @@
     ],
     "android": {
       "package": "com.adi.sunportopenworld",
-      "versionCode": 5,
       "permissions": [
         "RECORD_AUDIO",
         "MODIFY_AUDIO_SETTINGS",
@@ -32,7 +31,7 @@
         "VIBRATE",
         "WAKE_LOCK"
       ],
-      "versionCode": 1,
+      "versionCode": 6,
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#121638"
@@ -44,6 +43,11 @@
     },
     "icon": "./assets/icon.png",
     "description": "Sunport: Open World is an original low-poly open-world driving and exploration game.",
-    "extra": {}
+    "extra": {
+      "eas": {
+        "projectId": "1553f183-3bf9-4ac7-8029-04adbeb75117"
+      }
+    },
+    "owner": "adityasonis-organisation"
   }
 }
