@@ -1,3 +1,10 @@
 node_modules/
 .expo
+.expo-export-check/
 .env
+.gradle/
+build/
+**/build/
+local.properties
+*.keystore
+*.jks

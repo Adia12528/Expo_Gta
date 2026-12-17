@@ -23,7 +23,7 @@ export default function App() {
         await a.downloadAsync();
         setUri(a.localUri || a.uri);
       } catch (e) { setErr(String(e)); }
-      try { await ScreenOrientation.unlockAsync(); } catch {}
+      try { await ScreenOrientation.lockAsync(ScreenOrientation.OrientationLock.LANDSCAPE); } catch {}
       if (Platform.OS === "android") {
         try { await NavigationBar.setVisibilityAsync("hidden"); } catch {}
         try { await NavigationBar.setBehaviorAsync("overlay-swipe"); } catch {}
@@ -65,7 +65,7 @@ export default function App() {
           onMessage={(e) => {
             const m = e.nativeEvent.data;
             if (m === "orient:landscape") ScreenOrientation.lockAsync(ScreenOrientation.OrientationLock.LANDSCAPE).catch(() => {});
-            else if (m === "orient:auto") ScreenOrientation.unlockAsync().catch(() => {});
+            else if (m === "orient:auto") ScreenOrientation.lockAsync(ScreenOrientation.OrientationLock.LANDSCAPE).catch(() => {});
           }}
         />
       ) : (
