@@ -43,6 +43,11 @@
     },
     "icon": "./assets/icon.png",
     "description": "Sunport: Open World is an original low-poly open-world driving and exploration game.",
-    "extra": {}
+    "extra": {
+      "eas": {
+        "projectId": "d4a37fcb-c690-46f6-b5d1-e44608144fd1"
+      }
+    },
+    "owner": "adisoni.01"
   }
 }
